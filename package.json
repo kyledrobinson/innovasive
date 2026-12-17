@@ -1,0 +1,13 @@
+{
+  "name": "innovasive",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "db:init": "wrangler d1 execute DB --local --file=schema.sql",
+    "dev": "wrangler dev --local"
+  },
+  "devDependencies": {
+    "wrangler": "4.92.0"
+  }
+}

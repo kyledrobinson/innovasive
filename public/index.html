@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b18">
+  <meta name="description" content="Innovasive is a field guide to noticing invasive species, learning your local ecosystem, and taking informed action. Starting in Toronto.">
+  <title>Innovasive — Toronto sightings, field guide and local programs</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101b18;--panel:#1a2924;--line:#3a5046;--ink:#eff4e7;--muted:#b8c6b6;--lime:#d6ed79;--orange:#e9a66d;--teal:#84b9ab;font-family:Arial,Helvetica,sans-serif;font-size:16px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);line-height:1.5}a{color:inherit}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--lime);outline-offset:3px}.shell{width:min(1180px,calc(100% - 40px));margin:auto}.skip{position:absolute;top:-80px;left:16px;background:var(--lime);color:#111;padding:10px;z-index:20}.skip:focus{top:10px}header{border-bottom:1px solid var(--line);position:relative;z-index:2;background:#101b18e8}.nav{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:1.28rem;font-weight:800;letter-spacing:-.04em}.mark{width:36px;height:36px;border:2px solid var(--lime);border-radius:50% 50% 50% 7%;display:grid;place-items:center;transform:rotate(-30deg)}.mark svg{transform:rotate(30deg)}nav{display:flex;gap:30px;align-items:center}nav a{text-decoration:none;color:var(--muted);font-size:.94rem}nav a:hover{color:var(--lime)}.nav-cta,.btn{background:var(--lime);color:#17221d;border:1px solid var(--lime);padding:12px 18px;border-radius:6px;font-weight:800;text-decoration:none;display:inline-flex;justify-content:center;align-items:center;gap:8px}.btn:hover,.nav-cta:hover{background:#eef9b0}.btn.secondary{background:transparent;color:var(--ink);border-color:#668074}.btn.secondary:hover{border-color:var(--lime)}.eyebrow{color:var(--lime);font-size:.78rem;text-transform:uppercase;font-weight:800;letter-spacing:.16em;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:25px;height:1px;background:currentColor}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(3.45rem,7.6vw,7rem);line-height:.99;letter-spacing:-.075em;margin:28px 0 26px;max-width:770px}h1 em{font-style:normal;color:var(--lime)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.section{padding:90px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:33px}.section h2{font-size:clamp(2.5rem,5vw,4.4rem);letter-spacing:-.065em;line-height:1.03;margin:14px 0 0}.section-lede{max-width:460px;color:var(--muted);margin:0;line-height:1.65}.field{background:#15241f}.toolbar{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;margin:24px 0}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:transparent;color:var(--muted);padding:10px 15px;border-radius:100px}.filter[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#142019;font-weight:700}.search{background:#0d1915;border:1px solid var(--line);border-radius:6px;color:var(--ink);padding:10px 14px;min-width:240px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:#1d3027;border:1px solid #405948;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}.card:hover{border-color:#9eb66b}.badge{position:absolute;top:15px;left:16px;border-radius:100px;background:#10221ccb;border:1px solid #a1b69577;padding:5px 10px;font-size:.74rem;text-transform:uppercase;letter-spacing:.08em}.card-body{padding:22px;display:flex;flex-direction:column;flex:1}.latin{color:var(--teal);font-style:italic;font-size:.88rem}.card h3{font-size:1.52rem;letter-spacing:-.04em;margin:7px 0}.card p{color:var(--muted);font-size:.94rem;line-height:1.55;flex:1}.card a{color:var(--lime);font-weight:700;text-underline-offset:4px}.empty{color:var(--muted);padding:20px}.path{background:#dce8c4;color:#15251d}.path .eyebrow{color:#376046}.path .section-lede{color:#45584b}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}.step{border-top:2px solid #45664c;padding:24px 12px 10px 0}.step .icon{font-size:2rem;color:#3f744f;margin-bottom:15px}.step h3{font-size:1.45rem;letter-spacing:-.04em}.step p{color:#465a4c;max-width:320px}.report-box{margin-top:35px;background:#18362a;color:var(--ink);padding:27px 32px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;gap:25px}.report-box p{color:#d1decf;margin:5px 0 0}.places{background:#101b18}.places-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}.place{border:1px solid var(--line);background:var(--panel);padding:28px;border-radius:8px}.place small{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:var(--lime)}.place h3{font-size:1.65rem;margin:15px 0 10px;letter-spacing:-.04em}.place p{color:var(--muted)}.place a{color:var(--lime);font-weight:700;text-underline-offset:4px}.future{background:#223d32;padding:70px 0;border-top:1px solid #52775b}.future-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.future h2{font-size:clamp(2.5rem,4vw,4rem);line-height:1.05;letter-spacing:-.06em}.future p{color:#d2dfcf;max-width:510px}.map-concept{min-height:310px;border:1px solid #7da285;background:radial-gradient(circle at 27% 32%,#b9d37655 0 3px,transparent 4px),radial-gradient(circle at 68% 63%,#d2a679 0 5px,transparent 6px),repeating-linear-gradient(28deg,transparent 0 55px,#88a98b22 56px 57px),#172d24;border-radius:8px;position:relative;overflow:hidden}.map-concept:before,.map-concept:after{content:"";position:absolute;width:70%;height:140px;border:25px solid #6c9da2;transform:rotate(-30deg);border-radius:50%;left:-60px;top:90px;opacity:.36}.map-concept:after{left:55%;top:-30px;width:35%;height:320px;transform:rotate(35deg);border-width:10px}.map-label{position:absolute;background:#d6ed79;color:#15251d;padding:8px 11px;border-radius:4px;font-weight:800;font-size:.8rem;top:26px;left:24px}.map-caption{position:absolute;bottom:20px;right:20px;background:#102017e8;padding:10px 13px;border:1px solid #84a98c;color:#dce8c4;font-size:.78rem}footer{padding:45px 0;color:var(--muted);border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot p{max-width:490px;font-size:.88rem}.foot a{color:var(--muted)}.footlinks{display:flex;gap:22px;flex-wrap:wrap}dialog{background:#172820;color:var(--ink);border:1px solid #769477;border-radius:10px;width:min(600px,calc(100% - 28px));padding:30px;box-shadow:0 30px 100px #0009}dialog::backdrop{background:#06110dc9}dialog h2{font-size:2rem;letter-spacing:-.05em;margin-bottom:6px}dialog p{color:var(--muted)}dialog ul{padding-left:20px;color:var(--muted)}dialog li{margin:10px 0}.close{float:right;background:none;color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:5px 10px}.dialog-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-lede{margin-top:20px}.future-grid{gap:24px}}@media(max-width:640px){.shell{width:min(100% - 32px,1180px)}.nav{min-height:68px}nav{gap:14px}nav a:not(.nav-cta){display:none}.nav-cta{padding:9px 12px;font-size:.85rem}.art{min-height:290px}h1{font-size:clamp(3.25rem,14vw,5rem)}.section{padding:64px 0}.cards,.steps,.places-grid,.future-grid{grid-template-columns:1fr}.toolbar{display:block}.search{width:100%;margin-top:15px}.report-box{display:block}.report-box .btn{margin-top:20px}.future{padding:65px 0}.map-concept{min-height:245px}}
+    .hero{background:#101c17;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+    .hero-grid{position:relative;display:flex;align-items:center;min-height:clamp(570px,47vw,665px);padding:54px 0}
+    .hero-photo{position:absolute;inset:0 0 0 31%}
+    .hero-photo img,.card-art img,.stage img,.views img{width:100%;height:100%;object-fit:cover;display:block}
+    .hero-photo img{object-position:55% 50%}
+    .hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101c17 0%,#101c17db 11%,#101c1759 30%,transparent 49%),linear-gradient(0deg,#09130fe6,transparent 26%)}
+    h1{font-size:clamp(4.4rem,7vw,6.4rem);line-height:.97;margin:24px 0}
+    .intro{width:48%}
+    .intro p{font-size:1.1rem;line-height:1.6;color:#d2decf;max-width:455px;margin:0}
+    .specimen{position:absolute;right:0;bottom:28px;display:flex;gap:15px;align-items:center;text-align:left;color:white;padding:8px 4px;font-weight:700;background:none;border:0;font-size:1.125rem;text-shadow:0 1px 5px #000}
+    .specimen svg{color:var(--lime)}
+    .specimen i{display:block;font-size:.94rem;font-weight:400;color:#e0eadc}
+    .specimen:hover span{color:var(--lime)}
+    .field{padding-top:68px}
+    .section-head h2{text-wrap:balance}
+    .search::placeholder{color:#a0b6a8}
+    .cards{gap:20px}
+    .card{position:relative}
+    .card-art{aspect-ratio:1.52;position:relative;overflow:hidden;background:#101b18}
+    .card-art img{transition:transform .35s}
+    .card:hover img{transform:scale(1.035)}
+    .badge{font-size:.78rem;background:#0e1b16e6}
+    .card p{font-size:1rem}
+    .open-note{display:flex;align-items:center;gap:9px;background:none;padding:0;border:0;color:var(--lime);align-self:flex-start;font-weight:bold}
+    .open-note:after{content:"";position:absolute;inset:0}
+    .card:has(:focus-visible){outline:3px solid var(--lime);outline-offset:3px}
+    body:has(dialog[open]){overflow:hidden}
+    dialog{padding:0;border:1px solid #51695b;max-height:92dvh;width:min(1040px,calc(100% - 32px));max-width:none;overscroll-behavior:contain}
+    dialog::backdrop{background:#050f0ce6}
+    .detail-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 28px}
+    dialog h2{margin:0;line-height:1.15}
+    .close,.zoom-tool{border-radius:50%;width:44px;height:44px;flex:none;background:#112019;color:white;display:grid;place-items:center;border:1px solid #72907d}
+    .close:hover,.zoom-tool:hover{color:var(--lime);border-color:var(--lime)}
+    .detail-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:30px;padding:0 28px 28px}
+    .stage{position:relative;display:block;width:100%;padding:0;aspect-ratio:1.45;border:none;border-radius:6px;overflow:hidden;background:#0a120f;cursor:zoom-in}
+    .stage img{object-fit:contain}
+    .enlarge{display:flex;gap:7px;align-items:center;position:absolute;bottom:12px;right:12px;padding:7px 12px;border-radius:5px;background:#0a1510e8;font-size:.875rem;color:white}
+    .views{display:flex;gap:12px;margin:14px 0}
+    .view{flex:1;display:flex;gap:9px;align-items:center;border:1px solid var(--line);border-radius:5px;padding:6px;text-align:left;color:var(--muted);background:none;font-weight:bold;font-size:.94rem}
+    .view[aria-pressed=true]{color:var(--lime);border-color:var(--lime);background:#d6ed790b}
+    .views img{width:54px;height:44px;border-radius:3px}
+    .detail-grid p{margin:0}
+    .credit{font-size:.8125rem;color:var(--muted);margin-top:9px;line-height:1.6}
+    .credit a{text-underline-offset:3px}
+    .detail-grid .caption{color:var(--ink)}
+    .checks h3{margin:0 0 8px;font-size:1.375rem;letter-spacing:-.03em}
+    .checks li{margin:0 0 13px}
+    .checks li::marker{color:var(--lime)}
+    .checks ul{padding-left:18px;margin-top:12px}
+    .dialog-actions .btn{font-size:.94rem;padding:10px 13px}
+    #viewer{width:100%;height:100dvh;max-height:100dvh;background:#07100d;border:none;border-radius:0;overflow:hidden}
+    #viewer[open]{display:flex;flex-direction:column}
+    .viewer-bar{display:flex;align-items:center;gap:10px;padding:10px 18px}
+    #view-name{margin-right:auto;line-height:1.2}
+    .zoom-tool:disabled{opacity:.4;cursor:default}
+    .pan{flex:1;min-height:0;overflow:auto;display:flex;overscroll-behavior:contain}
+    .pan img{flex:none;display:block;margin:auto;user-select:none}
+    #view-caption{padding:12px 18px;text-align:center;margin:0;line-height:1.35}
+    @media(max-width:1000px){
+      .intro{width:54%}.intro p{max-width:375px}
+      .hero-photo{left:34%}.hero-photo:after{background:linear-gradient(90deg,#101c17,#101c1760 38%,transparent 60%),linear-gradient(0deg,#09130fe6,transparent 28%)}
+      .detail-grid{grid-template-columns:1.2fr 1fr;gap:20px}
+    }
+    @media(max-width:800px){
+      .hero-grid{display:block;padding:36px 0 0;min-height:0}
+      .hero{display:flex;flex-direction:column}
+      .hero-photo{position:relative;inset:auto;order:2;aspect-ratio:1.75;margin-top:-16px}
+      .hero-photo:after{background:linear-gradient(#101c17,transparent 18%,transparent 65%,#09130feb)}
+      .specimen{bottom:auto;top:calc(100% + 57.14vw - 96px);right:0;font-size:1rem;line-height:1.3}
+      .intro{width:100%}.intro p{max-width:550px;font-size:1rem}
+      .hero-grid{z-index:1}.actions{margin-top:20px;gap:8px}.intro .btn{font-size:.94rem;padding:11px 13px}
+      h1{font-size:clamp(3.25rem,12vw,5rem);margin:18px 0}
+      h1 em br{display:none}
+      .detail-grid{display:block;padding:0 18px 22px}
+      .detail-head{padding:16px 18px;position:sticky;top:0;background:#172820;z-index:1}
+      dialog h2{font-size:1.55rem}
+      .checks{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+      .view{font-size:.875rem}.views{gap:8px}.views img{width:40px;height:38px}
+      .field{padding-top:44px}.viewer-bar{padding:10px;gap:6px}
+    }
+    @media(max-width:480px){
+      h1 em br{display:block}.actions .btn{flex:auto}
+      .intro .btn{font-size:.875rem;padding:11px 9px}
+      .hero-photo{aspect-ratio:1.42;margin-top:0}
+      .specimen{top:calc(100% + 70.42vw - 68px)}
+      .eyebrow{font-size:.75rem;letter-spacing:.12em}
+      dialog{width:calc(100% - 16px);max-height:96dvh}
+      .dialog-actions{gap:8px}.dialog-actions .btn{padding:10px;font-size:.875rem}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card-art img{transition:none}}
+  </style>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="leaflet/leaflet.css">
+  <link rel="stylesheet" href="local.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="shell nav"><a class="brand" href="#top" aria-label="Innovasive home"><span class="mark"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20c1-9 6-14 16-16-1 10-6 15-16 16Zm2-2 12-12" stroke="#d6ed79" stroke-width="1.8"/></svg></span> innovasive</a><nav aria-label="Main"><a href="#field-guide">Field guide</a><a href="#sightings" class="nav-map"><span class="long">Sightings map</span><span class="short">Map</span></a><a href="#programs" class="nav-programs">Programs</a><button class="nav-cta" data-draft>Report<span class="long">a sighting</span></button></nav></div></header>
+  <main id="main">
+  <section class="hero" id="top">
+    <div class="hero-photo">
+      <img src="photos/garlic-flowers.webp" alt="Four white petals surround the yellow centre of each garlic mustard flower." fetchpriority="high">
+    </div>
+    <div class="shell hero-grid">
+      <div class="intro">
+        <div class="eyebrow">Toronto · Invasive plant guide</div>
+        <h1>Get to know<br>the <em>place <br>you live.</em></h1>
+        <p>What’s growing beside the trail? Compare Ontario’s invasive plants in photographs, learn the clues and report what you find.</p>
+        <div class="actions"><a class="btn" href="#field-guide">Explore the field guide</a><a class="btn secondary" href="#sightings">View sightings</a></div>
+      </div>
+      <button class="specimen" data-id="garlic" aria-label="See garlic mustard photos and identification clues">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 11V3h8m12 0h8v8M2 21v8h8m12 0h8v-8"/><circle cx="16" cy="16" r="7"/><path d="M16 12v8m-4-4h8"/></svg>
+        <span>Garlic mustard<i>Alliaria petiolata</i></span>
+      </button>
+    </div>
+  </section>
+
+  <section id="sightings" class="section shell local">
+    <div class="section-head"><div><div class="eyebrow">Toronto area · iNaturalist</div><h2>Plant sightings</h2></div><p class="section-lede">Choose a plant, then tap a point to see the original observation. Each point marks a past sighting. It doesn’t show the size or current extent of a patch.</p></div>
+    <div class="map-tools">
+      <div class="switch"><button id="mapMode" aria-pressed="true">Map</button><button id="listMode" aria-pressed="false">List</button></div>
+      <select id="period" aria-label="Observation dates"><option value="0">All sampled dates</option><option value="365">Past year</option><option value="90">Past 90 days</option><option value="30">Past 30 days</option></select>
+      <button class="btn" data-draft>Report a sighting</button>
+    </div>
+    <div class="explorer">
+      <div id="plant-key" role="group" aria-label="Sightings by plant"></div>
+      <div class="plot">
+        <div id="mapPane"><div id="map" aria-label="Toronto plant sightings" role="region"></div>
+          <button id="resetMap">Reset view</button></div>
+        <div id="obsList" hidden tabindex="0" aria-label="Observations by date"></div>
+        <div id="mapStatus" role="status">Loading observations…</div>
+      </div>
+    </div>
+    <div class="data-foot"><p id="stamp" aria-live="polite">Checking iNaturalist…</p><button id="refresh" class="textlink">Refresh data</button></div>
+    <details class="method"><summary>Where do these sightings come from?</summary><p>We check <a href="https://www.inaturalist.org/observations" target="_blank" rel="noopener">iNaturalist</a> for up to 55 recent research-grade observations per plant in a box around Toronto. Results include some neighbouring areas. We exclude obscured locations and reported uncertainties over 500 m. Points are rounded to about 100 m. For Phragmites, only the introduced subspecies is included.</p><p>The map checks for updates when opened and reuses results for up to an hour. A saved sample appears if the source is unavailable. A zero count means no matching records in this sample. It doesn’t rule out a species. Open the list for observer credits, licences and original records.</p></details>
+  </section>
+  <section id="programs" class="section local"><div class="shell">
+    <div class="section-head"><div><div class="eyebrow">Toronto &amp; Ontario</div><h2>Local programs</h2></div><p class="section-lede">Find stewardship days, workshops and invasive species training. Check availability and register directly with the organizer.</p></div>
+    <div id="agenda" aria-live="polite">Loading programs…</div>
+    <div class="data-foot"><p id="lastCheck"></p><a href="#get-involved">More local organizations</a></div>
+  </div></section>
+  <dialog id="draft" aria-labelledby="draftTitle">
+    <div class="detail-head"><h2 id="draftTitle">Report a sighting</h2><button id="cancelDraft" class="close" aria-label="Close report">×</button></div>
+    <form id="draftForm">
+      <p>Prepare your notes here, then submit them on EDDMapS or iNaturalist with your photos. This draft stays in this tab.</p>
+      <div class="pair">
+        <label>Suspected plant<select id="plant"><option>Unsure</option></select></label>
+        <label>Date observed<input id="when" type="date" required></label>
+      </div>
+      <label>Location or coordinates<input id="where" required placeholder="Park and nearest trail, or latitude, longitude" maxlength="200"></label>
+      <div class="pin-tools"><button type="button" id="locate" class="textlink">Use my location</button><button type="button" id="choosePin" class="textlink">Choose on map</button></div>
+      <div id="pick" hidden><div id="pinMap" aria-label="Tap to select the sighting location"></div><small>Tap the map to place or move the pin.</small></div>
+      <div id="locMsg" role="status"></div>
+      <label>Field notes<textarea id="describe" rows="3" placeholder="How large is the patch? What features did you notice?" maxlength="2000"></textarea></label>
+      <p class="tip">Take a wide photo and a close-up from a safe spot. Check the reporting service’s privacy settings before sharing a precise location.</p>
+      <button class="btn" id="copyDraft">Copy report notes</button><span role="status" id="copyMsg"></span>
+      <textarea id="fallbackCopy" readonly hidden aria-label="Select and copy your report"></textarea>
+      <h3>Submit to one service</h3>
+      <div class="pin-tools"><a class="btn secondary" href="https://www.eddmaps.org/" target="_blank" rel="noopener">Open EDDMapS</a><a class="btn secondary" href="https://www.inaturalist.org/observations/upload" target="_blank" rel="noopener">Open iNaturalist</a></div>
+      <p class="tip">Paste the notes, confirm the location and attach your photos there. You can also call Ontario’s Invading Species Hotline at <a href="tel:+18005637711">1-800-563-7711</a>.</p>
+    </form>
+  </dialog>
+
+  <section class="section field" id="field-guide"><div class="shell"><div class="section-head"><div><div class="eyebrow">Field notes</div><h2>Know what to look for.</h2></div><p class="section-lede">Select a plant to compare two photos and zoom in on key features. Check lookalikes in the Ontario guide before reporting a sighting.</p></div><div class="toolbar"><div class="filters" role="group" aria-label="Filter species"><button class="filter" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="land" aria-pressed="false">On land</button><button class="filter" data-filter="water" aria-pressed="false">Near water</button></div><input class="search" id="search" type="search" placeholder="Search species or clues" aria-label="Search species"></div><div class="cards" id="cards"></div><p class="empty" id="empty" hidden>No matching field notes. Try another search.</p></div></section>
+  <section class="section path" id="how-it-works"><div class="shell"><div class="section-head"><div><div class="eyebrow">A careful first response</div><h2>Spot it. Check it. Report it.</h2></div><p class="section-lede">You do not need to remove anything to make a useful contribution. Good observations help specialists and stewards decide what comes next.</p></div><div class="steps"><div class="step"><div class="icon" aria-hidden="true">◎</div><h3>Observe</h3><p>Stay on permitted paths. Note the location, habitat, date, and size of the patch. Photograph the whole plant and close details.</p></div><div class="step"><div class="icon" aria-hidden="true">⌕</div><h3>Compare</h3><p>Use the linked species guides to check distinguishing features and lookalikes. If you are uncertain, record that uncertainty.</p></div><div class="step"><div class="icon" aria-hidden="true">✳</div><h3>Report</h3><p>Submit a sighting through EDDMapS or the Ontario hotline. Leave control and disposal to guidance from land managers and trained groups.</p></div></div><div class="report-box"><div><strong>Ready to document a sighting?</strong><p>Ontario’s established reporting network accepts location and photos.</p></div><button class="btn" data-draft>Prepare a report</button></div></div></section>
+  <section class="section places" id="get-involved"><div class="shell"><div class="section-head"><div><div class="eyebrow">From screen to soil</div><h2>Find your people.</h2></div><p class="section-lede">Knowledge gets better outdoors and with local experts. Check organizers’ pages for current schedules before heading out.</p></div><div class="places-grid"><article class="place"><small>Volunteer · Toronto</small><h3>Toronto Nature Stewards</h3><p>Join a local stewardship site and learn to identify native and invasive plants with lead stewards.</p><a href="https://torontonaturestewards.org/get-involved/" target="_blank" rel="noopener">Explore stewardship sites</a></article><article class="place"><small>Learning · Toronto</small><h3>City nature programs</h3><p>Explore the City’s nature and eco programs, including opportunities to learn about the urban forest.</p><a href="https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/arts-hobbies-interests/nature-eco-programs/" target="_blank" rel="noopener">Browse City programs</a></article><article class="place"><small>Species knowledge · Ontario</small><h3>Ontario Invasive Plant Council</h3><p>Use species profiles and management resources to check identification and understand responsible control.</p><a href="https://www.ontarioinvasiveplants.ca/invasive-plants/species/" target="_blank" rel="noopener">Browse species profiles</a></article><article class="place"><small>Reporting · Ontario</small><h3>Invasive Species Centre</h3><p>Learn what information to collect and where to send a suspected invasive species sighting.</p><a href="https://www.invasivespeciescentre.ca/report-a-sighting/" target="_blank" rel="noopener">Learn how to report</a></article></div></div></section>
+  </main>
+  <footer><div class="shell foot"><div><a class="brand" href="#top">innovasive</a><p>Learn the landscape. Protect what belongs. A project by Kyle Robinson, beginning in Toronto.</p></div><div class="footlinks"><a href="#programs">Local programs</a><a href="#sightings">Sightings map</a><a href="#field-guide">Field guide</a><a href="#how-it-works">Take action</a><a href="#get-involved">Get involved</a></div></div></footer>
+  <dialog id="detail" aria-labelledby="name">
+    <div class="detail-head">
+      <div><h2 id="name"></h2><span class="latin" id="latin"></span></div>
+      <button class="close" aria-label="Close field note" autofocus><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    </div>
+    <div class="detail-grid">
+      <div class="gallery">
+        <button class="stage" aria-label="Enlarge photograph">
+          <img id="reference" alt="">
+          <span class="enlarge"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg>Enlarge</span>
+        </button>
+        <div class="views" id="views" role="group" aria-label="Choose a photograph"></div>
+        <p class="caption" id="caption" aria-live="polite"></p>
+        <div class="credit" id="credit"></div>
+      </div>
+      <div class="checks">
+        <h3>What to check</h3>
+        <ul id="notes"></ul>
+        <div class="dialog-actions"><a class="btn" id="source" target="_blank" rel="noopener">Open Ontario guide</a><button class="btn secondary" id="fromNote" data-draft>Report a sighting</button></div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="view-name">
+    <div class="viewer-bar"><strong id="view-name"></strong>
+      <button class="zoom-tool" id="minus" aria-label="Zoom out">−</button>
+      <button class="zoom-tool" id="plus" aria-label="Zoom in">+</button>
+      <button class="close" aria-label="Close enlarged photo" autofocus><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    </div>
+    <div class="pan" tabindex="0" aria-label="Photograph. Zoom in and drag or use arrow keys to move."><img id="large" draggable="false" alt=""></div>
+    <p id="view-caption"></p>
+  </dialog>
+  <script>
+  const species = [
+  {
+    "id": "reed",
+    "name": "Invasive Phragmites",
+    "latin": "Phragmites australis subsp. australis",
+    "zone": "water",
+    "clue": "Tall reeds with dense, feathery seed heads along wetland edges and roadsides.",
+    "url": "https://www.ontarioinvasiveplants.ca/invasive-plants/species/phragmites/",
+    "notes": [
+      "Look for tightly packed stems and long, blue-green leaves. Seed heads turn tan and can last into spring.",
+      "Native Phragmites often grows in looser stands with smaller seed heads. The two can overlap in appearance.",
+      "Photograph the stand, stem and leaf sheaths. A seed head alone cannot confirm the subspecies."
+    ],
+    "photos": [
+      {
+        "src": "photos/reed-plumes.webp",
+        "label": "Seed heads",
+        "caption": "Tan plumes rise above a dense stand of last season’s reeds in Oakville, Ontario.",
+        "author": "Ryan Hodnett",
+        "license": "by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:European_Reed_(Phragmites_australis_australis)_-_Oakville,_Ontario_2017-05-12.jpg"
+      },
+      {
+        "src": "photos/reed-leaves.webp",
+        "label": "Leaves",
+        "caption": "Follow the long, flat leaf blades as they arch away from the upright stems at the water’s edge.",
+        "author": "Michel Langeveld",
+        "license": "by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phragmites_australis_australis_206355159.jpg"
+      }
+    ]
+  },
+  {
+    "id": "buckthorn",
+    "name": "Common buckthorn",
+    "latin": "Rhamnus cathartica",
+    "zone": "land",
+    "clue": "A woodland shrub with curved leaf veins and clusters of shiny black fruit.",
+    "url": "https://www.ontarioinvasiveplants.ca/invasive-plants/species/buckthorn/",
+    "notes": [
+      "Trace the side veins. They curve towards the tip of the leaf.",
+      "Check the edges for fine teeth. Glossy buckthorn has smooth leaf edges.",
+      "Look for leaves in opposite or nearly opposite pairs. Fruit alone is a poor way to identify a shrub."
+    ],
+    "photos": [
+      {
+        "src": "photos/buckthorn-fruit.webp",
+        "label": "Fruit",
+        "caption": "The round, black fruit sits close to the woody twig on short stalks.",
+        "author": "Matt Lavin",
+        "license": "by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhamnus_cathartica_(8023754928).jpg"
+      },
+      {
+        "src": "photos/buckthorn-leaves.webp",
+        "label": "Leaves",
+        "caption": "Look closely at the arcing veins and tiny teeth along the edges of the oval leaves.",
+        "author": "NY State IPM Program at Cornell University",
+        "license": "by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhamnus_cathartica_-_leaves_(18442152103).jpg"
+      }
+    ]
+  },
+  {
+    "id": "vine",
+    "name": "Dog-strangling vine",
+    "latin": "Vincetoxicum rossicum",
+    "zone": "land",
+    "clue": "A twining vine with small, five-pointed pink flowers and slender green pods.",
+    "url": "https://www.ontarioinvasiveplants.ca/invasive-plants/species/dog-strangling-vine/",
+    "notes": [
+      "Look for smooth-edged oval leaves in pairs on a stem that winds around nearby plants.",
+      "Count five petals on the small pink to maroon flowers. They grow in clusters where leaves meet the stem.",
+      "The pointed pods are slimmer than common milkweed pods. Leave them in place to avoid spreading seeds."
+    ],
+    "photos": [
+      {
+        "src": "photos/vine-flowers.webp",
+        "label": "Flowers",
+        "caption": "Five narrow pink petals form a star around the pale centre of each flower.",
+        "author": "Epibase",
+        "license": "by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincetoxicum_rossicum1UME.JPG"
+      },
+      {
+        "src": "photos/vine-pods.webp",
+        "label": "Seed pods",
+        "caption": "Find the long green pods above the leaves. Each narrows to a fine point.",
+        "author": "NY State IPM Program at Cornell University",
+        "license": "by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincetoxicum_rossicum_-_seedpods_(18897741698).jpg"
+      }
+    ]
+  },
+  {
+    "id": "knotweed",
+    "name": "Japanese knotweed",
+    "latin": "Reynoutria japonica",
+    "zone": "land",
+    "clue": "Broad, flat-based leaves on jointed stems. Creamy flower sprays appear in late summer.",
+    "url": "https://www.ontarioinvasiveplants.ca/invasive-plants/species/japanese-knotweed/",
+    "notes": [
+      "Look for alternating leaves that form a zigzag along the stem.",
+      "Check where the stalk meets the leaf. Japanese knotweed usually has a flat base, while giant knotweed has a heart-shaped base.",
+      "Look for bamboo-like joints and reddish speckles on the stems. Leave stems intact as fragments can spread."
+    ],
+    "photos": [
+      {
+        "src": "photos/knotweed-flowers.webp",
+        "label": "Flowers",
+        "caption": "Pale sprays of tiny flowers rise above overlapping leaves in this dense patch.",
+        "author": "W.carter",
+        "license": "zero/1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Reynoutria_japonica_in_Brastad_1.jpg"
+      },
+      {
+        "src": "photos/knotweed-leaves.webp",
+        "label": "Leaves",
+        "caption": "Compare the broad, almost straight base of each leaf with its sharply pointed tip.",
+        "author": "Estelpziche",
+        "license": "zero/1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fallopia_japonica_20250620_135754.jpg"
+      }
+    ]
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic mustard",
+    "latin": "Alliaria petiolata",
+    "zone": "land",
+    "clue": "A woodland herb with four-petalled white flowers and sharply toothed upper leaves.",
+    "url": "https://www.ontarioinvasiveplants.ca/invasive-plants/species/garlic-mustard/",
+    "notes": [
+      "In the first year, rounded, scalloped leaves form a low rosette on the forest floor.",
+      "In the second year, look for triangular leaves and clusters of small white flowers on upright stems.",
+      "Slender green seed pods point upwards as the flowers fade. Check several features before recording a sighting."
+    ],
+    "photos": [
+      {
+        "src": "photos/garlic-flowers.webp",
+        "label": "Flowers",
+        "caption": "Count the four white petals on each garlic mustard flower. The small green spheres are unopened buds.",
+        "author": "Didier Descouens",
+        "license": "by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Alliaria_petiolata_-_flowers.jpg"
+      },
+      {
+        "src": "photos/garlic-leaves.webp",
+        "label": "Leaves",
+        "caption": "Notice the coarse teeth on the triangular leaves and the slim green pods above them.",
+        "author": "NY State IPM Program at Cornell University",
+        "license": "by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Alliaria_petiolata_-_whole_plant_(18555824829).jpg"
+      }
+    ]
+  },
+  {
+    "id": "soldier",
+    "name": "Water soldier",
+    "latin": "Stratiotes aloides",
+    "zone": "water",
+    "clue": "Sword-like leaves radiate from a central point at or below the water’s surface.",
+    "url": "https://www.ontario.ca/page/water-soldier",
+    "notes": [
+      "Look down from shore for star-shaped clusters of leaves. Several plants can form a floating mat.",
+      "Above the water, the leaves are stiff with sharp teeth along their edges. Submerged leaves are more flexible.",
+      "Compare with smooth-edged bur-reeds. Use a camera zoom to inspect the margins and avoid handling the plant."
+    ],
+    "photos": [
+      {
+        "src": "photos/soldier-rosettes.webp",
+        "label": "Rosettes",
+        "caption": "Seen from above, each plant forms a distinct rosette of long, pointed leaves.",
+        "author": "Meneerke bloem",
+        "license": "by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stratiotes_aloides_clump.jpg"
+      },
+      {
+        "src": "photos/soldier-flower.webp",
+        "label": "Flower",
+        "caption": "Look for a small white flower tucked among upright blades at the waterline.",
+        "author": "Jörg Hempel",
+        "license": "by-sa/3.0/de",
+        "source": "https://commons.wikimedia.org/wiki/File:Stratiotes_aloides_LC0258.jpg"
+      }
+    ]
+  }
+];
+  const $ = selector => document.querySelector(selector);
+  const cards = $('#cards'), search = $('#search'), dialog = $('#detail'), viewer = $('#viewer');
+  const small = photo => photo.src.replace('photos/', 'photos/small/');
+  const zoomIcon = '<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 6v8M6 10h8"/></svg>';
+  let filter='all', current, selected;
+  function render(){
+    const query = search.value.trim().toLowerCase();
+    const list = species.filter(s => (filter==='all'||s.zone===filter) &&
+      [s.name,s.latin,s.clue,...s.notes,...s.photos.map(p=>p.caption)].join(' ').toLowerCase().includes(query));
+    cards.replaceChildren();
+    for(const s of list){
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML = `<div class="card-art">
+        <img loading="lazy" src="${small(s.photos[0])}" alt="${s.photos[0].caption}">
+        <span class="badge">${s.zone==='water'?'Near water':'On land'}</span></div>
+        <div class="card-body"><span class="latin">${s.latin}</span><h3>${s.name}</h3><p>${s.clue}</p>
+        <button class="open-note" data-id="${s.id}" aria-label="View ${s.name} photos and clues">${zoomIcon}View photos &amp; clues</button></div>`;
+      cards.append(card);
+    }
+    $('#empty').hidden = !!list.length;
+  }
+  document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+    filter=btn.dataset.filter;
+    document.querySelectorAll('.filter').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+    render();
+  }));
+  search.addEventListener('input',render);
+  function selectPhoto(index){
+    selected = current.photos[index];
+    const p = selected, license = p.license;
+    const licenseLabel = license==='zero/1.0' ? 'CC0 1.0' : 'CC '+license.replaceAll('/',' ').toUpperCase();
+    const licenseLink = 'https://creativecommons.org/'+(license.startsWith('zero')?'publicdomain/':'licenses/')+license+'/';
+    // Keep the selected preview visible until its full-resolution photo loads.
+    const image = new Image();
+    image.id = 'reference';
+    image.alt = p.caption;
+    image.style.visibility = 'hidden';
+    $('.stage').style.background = 'center / contain no-repeat url("' + small(p) + '") #0a120f';
+    image.onload = () => {
+      if(image !== $('#reference')) return;
+      image.style.visibility = 'visible';
+      $('.stage').style.backgroundImage = 'none';
+    };
+    $('#reference').replaceWith(image);
+    image.src = p.src;
+    $('#caption').textContent = p.caption;
+    $('#credit').innerHTML = `<a href="${p.source}" target="_blank" rel="noopener">${p.author}</a> · <a href="${licenseLink}" target="_blank" rel="noopener">${licenseLabel}</a> · Wikimedia Commons · Resized, cropped in previews`;
+    document.querySelectorAll('.view').forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+  }
+  function openNote(s){
+    current = s;
+    $('#name').textContent = s.name;
+    $('#latin').textContent = s.latin;
+    $('#notes').innerHTML = s.notes.map(n=>`<li>${n}</li>`).join('');
+    $('#source').href = s.url;
+    $('#views').innerHTML = s.photos.map((p,i)=>`<button class="view" data-index="${i}"><img src="${small(p)}" alt="">${p.label}</button>`).join('');
+    selectPhoto(0);
+    dialog.showModal();
+    dialog.scrollTop = 0;
+  }
+  document.addEventListener('click',e=>{
+    const trigger=e.target.closest('button[data-id]');
+    if(trigger) openNote(species.find(s=>s.id===trigger.dataset.id));
+  });
+  $('#views').addEventListener('click',e=>{
+    const button=e.target.closest('button');
+    if(button) selectPhoto(+button.dataset.index);
+  });
+  for (const modal of [viewer,dialog]){
+    modal.querySelector('.close').onclick=()=>modal.close();
+    modal.addEventListener('click',e=>{
+      if(e.target!==modal)return;
+      const r=modal.getBoundingClientRect();
+      if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) modal.close();
+    });
+  }
+  const pan=$('.pan'), large=$('#large');
+  let magnification=1, drag;
+  function zoom(level,reset=false){
+    if(!large.naturalWidth||!viewer.open)return;
+    const x=reset ? 0.5 : (pan.scrollLeft+pan.clientWidth/2)/pan.scrollWidth;
+    const y=reset ? 0.5 : (pan.scrollTop+pan.clientHeight/2)/pan.scrollHeight;
+    magnification=Math.min(5,Math.max(1,level));
+    const ratio=Math.min(pan.clientWidth/large.naturalWidth,pan.clientHeight/large.naturalHeight);
+    large.style.width=large.naturalWidth*ratio*magnification+'px';
+    large.style.height=large.naturalHeight*ratio*magnification+'px';
+    pan.scrollLeft=x*pan.scrollWidth-pan.clientWidth/2;
+    pan.scrollTop=y*pan.scrollHeight-pan.clientHeight/2;
+    pan.style.cursor=magnification>1?'grab':'default';
+    $('#minus').disabled=magnification===1;
+    $('#plus').disabled=magnification===5;
+  }
+  $('.stage').onclick=()=>{
+    $('#view-name').textContent=current.name+' · '+selected.label;
+    $('#view-caption').textContent=selected.caption;
+    large.alt=selected.caption;
+    magnification=1;
+    large.style.visibility='hidden';
+    large.onload=()=>{zoom(1,true);large.style.visibility='visible'};
+    large.src=selected.src;
+    viewer.showModal();
+    if(large.complete){zoom(1,true);large.style.visibility='visible'}
+  };
+  $('#minus').onclick=()=>zoom(magnification-1);
+  $('#plus').onclick=()=>zoom(magnification+1);
+  viewer.addEventListener('keydown',e=>{
+    if(e.key==='+'||e.key==='=')zoom(magnification+1);
+    if(e.key==='-')zoom(magnification-1);
+  });
+  new ResizeObserver(()=>zoom(magnification)).observe(pan);
+  pan.addEventListener('pointerdown',e=>{
+    if(e.pointerType!=='mouse'||magnification===1||e.button!==0)return;
+    pan.setPointerCapture(e.pointerId);
+    drag={x:e.clientX+pan.scrollLeft,y:e.clientY+pan.scrollTop};
+    pan.style.cursor='grabbing';
+  });
+  pan.addEventListener('pointermove',e=>{
+    if(!drag)return;
+    pan.scrollLeft=drag.x-e.clientX;
+    pan.scrollTop=drag.y-e.clientY;
+  });
+  pan.onlostpointercapture=()=>{drag=null;pan.style.cursor=magnification>1?'grab':'default'};
+  render();
+  </script>
+  <script src="leaflet/leaflet.js"></script>
+  <script src="programs.js"></script>
+  <script src="sample.js"></script>
+  <script src="observations.js"></script>
+  <script src="local.js"></script>
+</body></html>
