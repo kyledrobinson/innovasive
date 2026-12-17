@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+*.pem
+*.log
+.DS_Store
+Thumbs.db
+*.zip
+*.bundle
+*.tar.gz
+Backup/
